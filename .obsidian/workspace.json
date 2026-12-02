@@ -25,7 +25,7 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Hashfall/Untitled.canvas",
+                "file": "Hashfall/todos.canvas",
                 "viewState": {
                   "x": 0,
                   "y": 0,
@@ -33,7 +33,7 @@
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Untitled"
+              "title": "todos"
             }
           }
         ],
@@ -213,8 +213,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -238,7 +237,7 @@
   "active": "ffba17b179473e53",
   "lastOpenFiles": [
     "Química/Projeto.canvas",
-    "Hashfall/Untitled.canvas",
+    "Hashfall/todos.canvas",
     "Hashfall/Untitled",
     "Hashfall",
     "Química/Drawing 2026-10-20 18.30.07.excalidraw.md",
