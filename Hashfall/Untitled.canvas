@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"09cbaa255e5656cb","x":-511,"y":-340,"width":250,"height":96,"type":"text","text":"Redução de XP por erro nas questões teóricas e alternativas."},
+		{"id":"f7be9d52b8f31276","x":-511,"y":-220,"width":250,"height":100,"type":"text","text":"Errar nas questões de código ou questões práticas não reduz pontos."},
+		{"id":"4c9c804f804cf0aa","x":-511,"y":-100,"width":250,"height":172,"type":"text","text":"Gravar junto com o XP do aluno a data em que a atividade foi feita (acessos posteriores não modificam a data de primeiro acesso)"}
+	],
+	"edges":[]
+}

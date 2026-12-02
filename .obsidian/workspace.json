@@ -25,29 +25,19 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Química/Projeto.canvas",
+                "file": "Hashfall/Untitled.canvas",
                 "viewState": {
-                  "x": -378.3114530771064,
-                  "y": -8603.957382507098,
-                  "zoom": -5.551115123125783e-16
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Projeto"
-            }
-          },
-          {
-            "id": "c43535ce9a0d8213",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Untitled"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -81,7 +71,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#Bruno",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -105,13 +95,11 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "98a2207cf297779d",
@@ -247,10 +235,13 @@
       "config-sync:Config Sync": false
     }
   },
-  "active": "c43535ce9a0d8213",
+  "active": "ffba17b179473e53",
   "lastOpenFiles": [
-    "Química/Drawing 2026-10-20 18.30.07.excalidraw.md",
     "Química/Projeto.canvas",
+    "Hashfall/Untitled.canvas",
+    "Hashfall/Untitled",
+    "Hashfall",
+    "Química/Drawing 2026-10-20 18.30.07.excalidraw.md",
     "file:/home/hashfall/Projects/Hash/9front-h20pro/HANDOFF.md",
     "Química/Untitled Kanban.md",
     "QuizArena/Kanban.md",
